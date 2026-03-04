@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-niu-gold: #D4AF37;
+  --color-niu-gold-light: #F4CF67;
+  --color-niu-dark: #0A0A0A;
+  --color-niu-card: #161616;
+  --color-niu-border: #262626;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-niu-dark text-slate-200 font-sans antialiased;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F4CF67 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F4CF67 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card-glass {
+  @apply bg-niu-card border border-niu-border rounded-xl shadow-2xl;
+}
+
+/* Recharts Customization */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #262626;
+}
+
+.recharts-text {
+  fill: #94a3b8;
+  font-size: 12px;
+}
